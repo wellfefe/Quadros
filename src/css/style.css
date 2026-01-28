@@ -1,0 +1,41 @@
+html{
+    font-family: "Public Sans", sans-serif;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.quadros{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.quadros .quadro{
+    width: 335px;;
+    height: 431px;
+    position: relative;
+}
+
+.quadros .quadro .title{
+    color: white;
+    font-weight: 700;
+    font-size: 30px;
+    position: relative;
+    top: 381px;
+    left: 26px;
+}
+
+.quadros .quadro .artist{
+    color: white;
+    font-weight: 300;
+    font-size: 17px;
+    position: relative;
+    top: 386px;
+    left: 26px;
+}
